@@ -1,4 +1,4 @@
-import sweetsLogoTransparent from "../../Visuals/sweet-logos/Sweets_x_B_logo.jpg";
+import sweetsLogoTransparent from "../../visuals/sweet-logos/Sweets_x_B_logo.jpg";
 import "./home.css";
 
 export function Home() {

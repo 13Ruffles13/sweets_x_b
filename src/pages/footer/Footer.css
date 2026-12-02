@@ -6,7 +6,7 @@
   min-height: clamp(100px, 12vw, 220px);
   padding: clamp(0.75rem, 2vw, 2rem);
   box-sizing: border-box;
-  background: url("../../Visuals/backgrounds/Sweet_Footer.jpg") no-repeat center
+  background: url("../../visuals/backgrounds/Sweet_Footer.jpg") no-repeat center
     center;
   background-size: cover;
 }

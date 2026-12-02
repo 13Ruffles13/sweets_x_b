@@ -1,4 +1,4 @@
-import yellowCake from "../../Visuals/sweets-to-order/sweetsSugarPowderYellowCake.png";
+import yellowCake from "../../visuals/sweets-to-order/sweetsSugarPowderYellowCake.png";
 import "./pastryShowCase.css";
 import { HeartIcon } from "../../components/heartIcon";
 
