@@ -6,7 +6,7 @@
     "useIgnoreFile": true
   },
   "files": {
-    "includes": ["**", "!src/Visuals/sweet-logos/Sweets_x_B_logo_icon.svg"]
+    "includes": ["**", "!src/visuals/sweet-logos/Sweets_x_B_logo_icon.svg"]
   },
   "formatter": {
     "indentStyle": "space",

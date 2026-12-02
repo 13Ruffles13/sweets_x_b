@@ -1,6 +1,6 @@
 import { Route, Routes } from "react-router";
-import { CustomerOrders } from "./CustomerOrders/customerOrdersRoute";
-import { MainHomeRoute } from "./Home/MainHomeRoute";
+import { CustomerOrders } from "./customer-orders/customerOrdersRoute";
+import { MainHomeRoute } from "./home/MainHomeRoute";
 
 export function AppRoutes() {
   return (
