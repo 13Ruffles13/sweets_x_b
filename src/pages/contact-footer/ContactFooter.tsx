@@ -1,5 +1,5 @@
 import "./ContactFooter.css";
-import SweetXB_InstagramIcon from "../../Visuals/contact-icons/icons8-instagram-50-white.png";
+import SweetXB_InstagramIcon from "../../visuals/contact-icons/icons8-instagram-50-white.png";
 
 export function ContactFooter() {
   return (

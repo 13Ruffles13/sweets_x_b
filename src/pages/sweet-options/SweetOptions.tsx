@@ -1,11 +1,11 @@
 import "./SweetOptions.css";
 import { Link } from "react-router";
 import { isFeatureEnabled } from "../../config/featureFlags";
-import BananaBreadLoaf from "../../Visuals/sweets-to-order/banana_bread_loaf.png";
-import PumpkinCreamCheeseMuffin from "../../Visuals/sweets-to-order/pumpkin_creamcheese_muffin.png";
-import SweetBeignets from "../../Visuals/sweets-to-order/Sweet_Beignets.jpg";
-import SweetBlueBerryMuffins from "../../Visuals/sweets-to-order/Sweet_BlueBerryMuffins.jpg";
-import AlmondCreamCheesePoundCake from "../../Visuals/sweets-to-order/sweetsSugarPowderYellowCake.png";
+import BananaBreadLoaf from "../../visuals/sweets-to-order/banana_bread_loaf.png";
+import PumpkinCreamCheeseMuffin from "../../visuals/sweets-to-order/pumpkin_creamcheese_muffin.png";
+import SweetBeignets from "../../visuals/sweets-to-order/Sweet_Beignets.jpg";
+import SweetBlueBerryMuffins from "../../visuals/sweets-to-order/Sweet_BlueBerryMuffins.jpg";
+import AlmondCreamCheesePoundCake from "../../visuals/sweets-to-order/sweetsSugarPowderYellowCake.png";
 import type { sweetOptionContract } from "./contract";
 
 export const sweetOptions: sweetOptionContract[] = [
