@@ -21,7 +21,7 @@ export default defineConfig({
   base: "/",
   test: {
     environment: "jsdom",
-    setupFiles: "./src/Test/setupTests.ts",
+    setupFiles: "./src/test/setupTests.ts",
     globals: true,
     coverage: {
       provider: "v8",
