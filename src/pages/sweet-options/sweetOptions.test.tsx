@@ -1,10 +1,10 @@
 import { render, screen } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
 import { describe, expect, test, vi } from "vitest";
-import { isFeatureEnabled } from "../../Config/featureFlags";
+import { isFeatureEnabled } from "../../config/featureFlags";
 import { SweetOptions, sweetOptions } from "./SweetOptions";
 
-vi.mock("../../Config/featureFlags", () => ({
+vi.mock("../../config/featureFlags", () => ({
   isFeatureEnabled: vi.fn(),
 }));
 

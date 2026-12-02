@@ -1,5 +1,5 @@
 import { HashRouter } from "react-router";
-import { AppRoutes } from "./Routes/AppRoutes";
+import { AppRoutes } from "./routes/appRoutes";
 import "./App.css";
 
 export function App() {

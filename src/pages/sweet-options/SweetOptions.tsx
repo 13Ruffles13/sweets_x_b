@@ -1,6 +1,6 @@
 import "./SweetOptions.css";
 import { Link } from "react-router";
-import { isFeatureEnabled } from "../../Config/featureFlags";
+import { isFeatureEnabled } from "../../config/featureFlags";
 import BananaBreadLoaf from "../../Visuals/sweets-to-order/banana_bread_loaf.png";
 import PumpkinCreamCheeseMuffin from "../../Visuals/sweets-to-order/pumpkin_creamcheese_muffin.png";
 import SweetBeignets from "../../Visuals/sweets-to-order/Sweet_Beignets.jpg";

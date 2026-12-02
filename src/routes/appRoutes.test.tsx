@@ -1,7 +1,7 @@
 import { render, screen } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
 import { describe, expect, test } from "vitest";
-import { AppRoutes } from "./AppRoutes";
+import { AppRoutes } from "./appRoutes";
 
 describe("AppRoutes component", () => {
   test("renders homepage route", () => {
