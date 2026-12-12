@@ -15,7 +15,7 @@ dist-ssr
 coverage
 
 # Mise
-mise.toml
+.mise.local.toml
 
 # Editor directories and files
 .vscode/*
