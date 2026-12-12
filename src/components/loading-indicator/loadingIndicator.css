@@ -1,0 +1,57 @@
+.loadingOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: #ffffff;
+  opacity: 1;
+  transition: opacity 0.5s ease;
+}
+
+.loadingOverlayHidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.loadingSpinner {
+  width: clamp(32px, 5vw, 56px);
+  aspect-ratio: 1;
+  border: clamp(3px, 0.5vw, 5px) solid #f8c1bd;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+.loadingOverlayHidden .loadingSpinner {
+  animation-play-state: paused;
+}
+
+.pageContent {
+  opacity: 1;
+  transition: opacity 0.5s ease;
+}
+
+.pageContentHidden {
+  opacity: 0;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loadingSpinner {
+    animation: none;
+  }
+
+  .loadingOverlay,
+  .pageContent {
+    transition: none;
+  }
+}
